@@ -1,10 +1,8 @@
-# Header 1 #1
-# Header 1 #2
-  
-## Header 2 #1
-## Header 2 #2
-  
-### Header 3 #1
+# Header 1
+# Header 1 x2
+## Header 2
+## Header 2 x2
+### Header 3
   
 - This
 - Is
@@ -28,7 +26,6 @@
 - [x] Check
 - [ ] List
   
-* List
 1. This
 2. Is
 3. A
@@ -49,3 +46,6 @@ This code would display to the console "Hello, World!" in Python.
 ```
 print(Hello, World!)
 ```
+  
+This is a picture of a dog  
+![Dog](/cat.webp)
