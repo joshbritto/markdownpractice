@@ -2,25 +2,25 @@
 # Header 1 #2
 ## Header 2 #1
 ## Header 2 #2
-### Header 3
+### Header 3 #1  
 - This
 - Is
 - A
 - Bulleted
-- List
+- List  
 | Column 1 | Column 2    |
-| -----------------------|
+| --------:|------------:|
 | Row 1    | Row 1 cont. |
 | Row 2    | Row 2 cont. |
 | Row 3    | Row 3 cont. |
 | Row 4    | Row 4 cont. |
-| Row 5    | Row 5 cont. |
-(This is a link to google.)[https://www.bing.com/]
-- [] This
-- [] Is
-- [] A
+| Row 5    | Row 5 cont. |  
+[This is a link to google.](https://www.bing.com/)  
+- [ ] This
+- [ ] Is
+- [ ] A
 - [x] Check
-- [] List
+- [ ] List  
 1. This
 2. Is
 3. A
@@ -30,12 +30,12 @@
    4. A
    4. Nested
    4. List
-5. List
-__This sentence is bold.__
-The word "**computer**" has been bolded in this sentence.
-_This sentence is italicized._
-The word "*computer*" has been italicized in this sentence.
-This code would display to the console "Hello, World!" in Python.
+5. List  
+__This sentence is bold.__  
+The word "**computer**" has been bolded in this sentence.  
+_This sentence is italicized._  
+The word "*computer*" has been italicized in this sentence.  
+This code would display to the console "Hello, World!" in Python.  
 ```
 print(Hello, World!)
 ```
